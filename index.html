@@ -4,111 +4,90 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Ömer Can Başboğa</title>
-<meta name="description" content="Full-stack developer in Istanbul. Java / Spring Boot, React, PostgreSQL, and rule + LLM data pipelines.">
+<meta name="description" content="Full-stack developer in Istanbul. Java and Spring Boot, React, PostgreSQL. Live demos of a micro-frontend portal, a sensor data service with failover, and a club approval system.">
 <meta property="og:type" content="website">
 <meta property="og:url" content="https://omercanbasboga.github.io/">
 <meta property="og:title" content="Ömer Can Başboğa">
-<meta property="og:description" content="Full-stack developer in Istanbul. Java / Spring Boot, React, PostgreSQL, and rule + LLM data pipelines.">
-<meta property="og:image" content="https://omercanbasboga.github.io/assets/profile.jpg">
-<meta name="twitter:card" content="summary">
+<meta property="og:description" content="Full-stack developer in Istanbul. Java and Spring Boot, React, PostgreSQL. Live demos inside.">
+<meta property="og:image" content="https://omercanbasboga.github.io/assets/shots/campus-portal.webp">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#111318" media="(prefers-color-scheme: dark)">
 <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
 <link rel="canonical" href="https://omercanbasboga.github.io/">
-<link rel="stylesheet" href="style.css?v=6">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Hanken+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css?v=7">
+<script>
+  // set the theme before first paint so there is no flash
+  try {
+    var t = localStorage.getItem("theme");
+    if (t === "light" || t === "dark") document.documentElement.dataset.theme = t;
+  } catch (e) {}
+</script>
 </head>
 <body>
-<header>
-  <p class="eyebrow">~/omercanbasboga</p>
-  <div class="header-top">
-    <h1 data-en="Omer Can Basboga" data-tr="Ömer Can Başboğa">Omer Can Basboga</h1>
-    <button id="lang-toggle" type="button" aria-label="Switch language">TR</button>
-  </div>
-  <p class="tagline" data-en="Full-stack developer. Java / Spring Boot on the backend, React on the frontend." data-tr="Full-stack yazılımcı. Backend'de Java / Spring Boot, frontend'de React.">Full-stack developer. Java / Spring Boot on the backend, React on the frontend.</p>
-  <div class="badges">
-    <span class="badge badge-status"><span class="dot"></span><span data-en="Open to opportunities" data-tr="Yeni fırsatlara açık">Open to opportunities</span></span>
-    <span class="badge">📍 Istanbul</span>
-    <span class="badge">🎓 <span data-en="Computer Engineering, 2026" data-tr="Bilgisayar Mühendisliği, 2026">Computer Engineering, 2026</span></span>
-  </div>
-  <nav>
-    <a href="https://github.com/Omercanbasboga">GitHub</a>
-    <a href="https://www.linkedin.com/in/%C3%B6mer-can-ba%C5%9Fbo%C4%9Fa-b7940223a/">LinkedIn</a>
-    <a href="mailto:omercan.basboga@gmail.com">Email</a>
-    <a href="assets/OmerCanBasboga_CV.pdf" data-en="CV (PDF)" data-tr="CV (PDF)">CV (PDF)</a>
-  </nav>
-</header>
+<div class="page">
+  <header class="top">
+    <div class="controls">
+      <button id="lang-toggle" type="button" aria-label="Türkçeye geç">TR</button>
+      <button id="theme-toggle" type="button" aria-label="Switch theme">
+        <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3a9 9 0 1 0 9 9 7 7 0 0 1-9-9z" fill="currentColor"/></svg>
+      </button>
+    </div>
 
-<main>
-  <section class="reveal">
-    <h2 data-en="About" data-tr="Hakkımda">About</h2>
-    <div class="about-block">
-      <img src="assets/profile.jpg" alt="Omer Can Basboga" class="profile-photo" id="profile-photo">
+    <h1 class="name" data-en="Omer Can Basboga" data-tr="Ömer Can Başboğa">Omer Can Basboga</h1>
+    <p class="lede" data-en="Full-stack developer. Java and Spring Boot on the server, React in the browser, and a lot of work on data that arrives messy from several places and has to end up clean and on a chart." data-tr="Full-stack yazılımcı. Sunucuda Java ve Spring Boot, tarayıcıda React; işimin büyük kısmı birkaç farklı yerden dağınık gelen veriyi temizleyip grafiğe dökmek.">Full-stack developer. Java and Spring Boot on the server, React in the browser, and a lot of work on data that arrives messy from several places and has to end up clean and on a chart.</p>
+
+    <ul class="facts">
+      <li class="status"><span class="dot" aria-hidden="true"></span><span data-en="Open to work: Istanbul or remote" data-tr="İş arıyorum: İstanbul ya da uzaktan">Open to work: Istanbul or remote</span></li>
+      <li data-en="Computer Engineering, 2026" data-tr="Bilgisayar Mühendisliği, 2026">Computer Engineering, 2026</li>
+    </ul>
+
+    <nav class="links" aria-label="Contact">
+      <a class="primary" href="assets/OmerCanBasboga_CV.pdf" data-en="CV (PDF)" data-tr="CV (PDF)">CV (PDF)</a>
+      <a href="mailto:omercan.basboga@gmail.com">omercan.basboga@gmail.com</a>
+      <a href="https://github.com/Omercanbasboga">GitHub</a>
+      <a href="https://www.linkedin.com/in/%C3%B6mer-can-ba%C5%9Fbo%C4%9Fa-b7940223a/">LinkedIn</a>
+    </nav>
+  </header>
+
+  <main>
+    <section aria-labelledby="demos-title">
+      <div class="section-head">
+        <h2 id="demos-title" data-en="Try these in your browser" data-tr="Tarayıcında deneyebileceklerin">Try these in your browser</h2>
+        <p data-en="Each one runs on GitHub Pages with made-up data. The code behind them comes from systems I built at work, rewritten so it can be public." data-tr="Hepsi GitHub Pages üzerinde, uydurma verilerle çalışıyor. Arkalarındaki kod işte kurduğum sistemlerden geliyor; herkese açık olabilsin diye yeniden yazıldı.">Each one runs on GitHub Pages with made-up data. The code behind them comes from systems I built at work, rewritten so it can be public.</p>
+      </div>
+      <div class="demos" id="demos"><!-- filled by script.js --></div>
+    </section>
+
+    <section aria-labelledby="more-title">
+      <div class="section-head">
+        <h2 id="more-title" data-en="More on GitHub" data-tr="GitHub'da diğerleri">More on GitHub</h2>
+      </div>
+      <div class="more" id="more"><!-- filled by script.js --></div>
+    </section>
+
+    <section class="about" aria-labelledby="about-title">
+      <img src="assets/profile.jpg" alt="Ömer Can Başboğa" class="photo" id="profile-photo" width="160" height="160">
       <div>
-        <p data-en="I'm based in Istanbul, still learning as I go. Most of my day-to-day has been Spring Boot, PostgreSQL, and React, usually on internal tools that other teams end up depending on." data-tr="İstanbul'da yaşıyorum, hâlâ öğrenerek ilerliyorum. Günlük işim çoğunlukla Spring Boot, PostgreSQL ve React oldu, genelde başka ekiplerin de bağımlı kaldığı iç araçlar üzerine.">
-          I'm based in Istanbul, still learning as I go. Most of my day-to-day has been Spring Boot,
-          PostgreSQL, and React, usually on internal tools that other teams end up depending on.
-        </p>
-        <p data-en="The projects below cover backend services, frontend dashboards, and a couple of games I built on the side." data-tr="Aşağıdaki projeler backend servisleri, frontend dashboard'ları ve boş vakitlerimde yaptığım birkaç oyunu kapsıyor.">
-          The projects below cover backend services, frontend dashboards, and a couple of games I built
-          on the side.
-        </p>
+        <h2 id="about-title" data-en="About" data-tr="Hakkımda">About</h2>
+        <p data-en="I'm based in Istanbul. Most of my day-to-day has been Spring Boot, PostgreSQL and React, usually on internal tools that other teams end up depending on: a sea-level monitoring service, the admin side of a single sign-on system, the club management system behind Club Office, and a matching pipeline where a local LLM only gets the cases the rules can't decide." data-tr="İstanbul'da yaşıyorum. Günlük işim çoğunlukla Spring Boot, PostgreSQL ve React oldu, genelde başka ekiplerin de bağımlı kaldığı iç araçlar üzerine: bir deniz seviyesi izleme servisi, bir tek oturum açma sisteminin yönetim tarafı, Club Office'in arkasındaki kulüp yönetim sistemi ve kuralların karar veremediği durumları yerel bir LLM'e bırakan bir eşleştirme hattı.">I'm based in Istanbul. Most of my day-to-day has been Spring Boot, PostgreSQL and React, usually on internal tools that other teams end up depending on: a sea-level monitoring service, the admin side of a single sign-on system, the club management system behind Club Office, and a matching pipeline where a local LLM only gets the cases the rules can't decide.</p>
+        <dl class="stack">
+          <dt data-en="Backend" data-tr="Backend">Backend</dt><dd>Java, Spring Boot, Spring Security, Node.js, Python</dd>
+          <dt data-en="Frontend" data-tr="Frontend">Frontend</dt><dd>React, MUI, Redux, Highcharts, d3</dd>
+          <dt data-en="Data" data-tr="Veri">Data</dt><dd>PostgreSQL, Redis, MongoDB, MS SQL, MySQL</dd>
+          <dt data-en="Tooling" data-tr="Araçlar">Tooling</dt><dd>Git, Docker, Ollama</dd>
+        </dl>
       </div>
-    </div>
-  </section>
+    </section>
+  </main>
 
-  <section class="reveal">
-    <h2 data-en="Stack" data-tr="Kullandığım teknolojiler">Stack</h2>
-    <div class="stack-grid">
-      <div class="stack-group">
-        <h3 data-en="Backend" data-tr="Backend">Backend</h3>
-        <div class="chips">
-          <span class="chip">Java</span>
-          <span class="chip">Spring Boot</span>
-          <span class="chip">Node.js</span>
-          <span class="chip">Express</span>
-          <span class="chip">Python</span>
-        </div>
-      </div>
-      <div class="stack-group">
-        <h3 data-en="Frontend" data-tr="Frontend">Frontend</h3>
-        <div class="chips">
-          <span class="chip">React</span>
-          <span class="chip">Redux</span>
-          <span class="chip">MUI</span>
-        </div>
-      </div>
-      <div class="stack-group">
-        <h3 data-en="Data" data-tr="Veri">Data</h3>
-        <div class="chips">
-          <span class="chip">PostgreSQL</span>
-          <span class="chip">MongoDB</span>
-          <span class="chip">Redis</span>
-          <span class="chip">MS SQL</span>
-          <span class="chip">MySQL</span>
-        </div>
-      </div>
-      <div class="stack-group">
-        <h3 data-en="Tooling" data-tr="Araçlar">Tooling</h3>
-        <div class="chips">
-          <span class="chip">Git</span>
-          <span class="chip">Docker</span>
-          <span class="chip">Ollama</span>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <section class="reveal">
-    <h2 data-en="Projects" data-tr="Projeler">Projects</h2>
-    <div class="grid" id="project-grid">
-      <!-- populated by script.js -->
-    </div>
-  </section>
-
-</main>
-
-<footer>
-  <p><span data-en="Last updated" data-tr="Son güncelleme">Last updated</span> <span id="updated"></span></p>
-</footer>
-
-<script src="script.js?v=6"></script>
+  <footer>
+    <p><span data-en="Last updated" data-tr="Son güncelleme">Last updated</span> <span id="updated"></span></p>
+  </footer>
+</div>
+<script src="script.js?v=7"></script>
 </body>
 </html>

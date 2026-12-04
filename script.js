@@ -111,8 +111,8 @@ const more = [
       {
         name: "hollowmere-vigil",
         demo: PAGES + "hollowmere-vigil/",
-        en: "A branching text RPG in the same world. Build a Warden, and most choices are real d20 checks against your stats. Three dungeons, six endings, English and Turkish.",
-        tr: "Aynı dünyada geçen dallanan bir metin RPG'si. Bir Warden yaratıyorsun, seçimlerin çoğu statlarına karşı gerçek bir d20 atışı. Üç zindan, altı son, İngilizce ve Türkçe."
+        en: "One night as the new Warden, written in Ink. Five ancestries, five callings, twelve endings, and the game remembers your earlier runs. All the pixel art is drawn in code. English and Turkish.",
+        tr: "Yeni Bekçi olarak tek bir gece, Ink ile yazıldı. Beş soy, beş sınıf, on iki son; oyun önceki oynayışlarını hatırlıyor. Bütün pixel art kodla çizildi. İngilizce ve Türkçe."
       }
     ]
   }
